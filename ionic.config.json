@@ -1,0 +1,7 @@
+{
+  "name": "KBP Go Online",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue"
+}
